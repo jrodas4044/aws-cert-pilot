@@ -14,11 +14,11 @@ Aquí tienes una propuesta profesional y moderna:
 
 Este proyecto se construyó en tiempo récord gracias a la integración de **IA Generativa** en cada etapa, optimizando los tiempos de entrega en un **90%**:
 
-1. **Definición de Requisitos (IA-Assisted):** Utilicé LLMs para el análisis de los dominios oficiales del examen de AWS y la creación de User Stories técnicas.
-2. **Diseño de Arquitectura Cloud (IA-Assisted):** El diseño de la infraestructura serverless fue validado y optimizado mediante prompts especializados en el *AWS Well-Architected Framework*.
-3. **Documentación de Arquitectura (IA-Assisted):** Generación automática de diagramas *Architecture-as-Code* y documentación técnica detallada de cada componente.
-4. **Inicio de Implementación (IA-Coding):** Desarrollo del núcleo en **Go** y **Node.js** asistido por herramientas de autocompletado y revisión de código con IA.
-5. **Despliegue y CI/CD (IA-Optimized):** Automatización de scripts de despliegue y configuración de **AWS Lambda/CloudFront** guiada por IA para asegurar las mejores prácticas de seguridad.
+1. [ ] **Definición de Requisitos (IA-Assisted):** Utilicé LLMs para el análisis de los dominios oficiales del examen de AWS y la creación de User Stories técnicas.
+2. [ ] **Diseño de Arquitectura Cloud (IA-Assisted):** El diseño de la infraestructura serverless fue validado y optimizado mediante prompts especializados en el *AWS Well-Architected Framework*.
+3. [ ] **Documentación de Arquitectura (IA-Assisted):** Generación automática de diagramas *Architecture-as-Code* y documentación técnica detallada de cada componente.
+4. [ ] **Inicio de Implementación (IA-Coding):** Desarrollo del núcleo en **Go** y **Node.js** asistido por herramientas de autocompletado y revisión de código con IA.
+5. [ ] **Despliegue y CI/CD (IA-Optimized):** Automatización de scripts de despliegue y configuración de **AWS Lambda/CloudFront** guiada por IA para asegurar las mejores prácticas de seguridad.
 
 ---
 
